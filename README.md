@@ -2123,13 +2123,6 @@ This roadmap is community-driven. If you have a resource, tool, or technique tha
 ---
 
 <p align="center">
-  <strong>Made with 🎯 by <a href="https://instagram.com/kerem.tech">@kerem.tech</a></strong><br>
   <sub>If this roadmap helped you, give it a ⭐ and share it with someone who needs it.</sub>
 </p>
 
-<p align="center">
-  <a href="https://instagram.com/kerem.tech"><img src="https://img.shields.io/badge/Follow-@kerem.tech-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://x.com/keraattin"><img src="https://img.shields.io/badge/Follow-@keraattin-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://github.com/keraattin"><img src="https://img.shields.io/badge/Follow-@keraattin-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://youtube.com/@keremtech"><img src="https://img.shields.io/badge/Subscribe-Kerem%20Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-</p>
