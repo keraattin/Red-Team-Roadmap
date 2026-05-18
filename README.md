@@ -5,7 +5,7 @@
 [![Follow on Instagram](https://img.shields.io/badge/Follow-@kerem.tech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kerem.tech)
 [![Follow on X](https://img.shields.io/badge/Follow-@keraattin-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/keraattin)
 [![Follow on GitHub](https://img.shields.io/badge/Follow-@keraattin-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/keraattin)
-[![YouTube](https://img.shields.io/badge/Subscribe-Kerem%20Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@keremtech)
+[![YouTube](https://img.shields.io/badge/Subscribe-Kerem%20Tech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@keraattin)
 
 ---
 
