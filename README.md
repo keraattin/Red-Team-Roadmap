@@ -1516,6 +1516,9 @@ Repeat for Kubernetes with Kubernetes Goat. By the end you will have hands-on pr
 | AWS Security Specialty | AWS | Intermediate | Defensive but builds AWS depth |
 | SC-100 | Microsoft | Advanced | Cybersecurity Architect on Microsoft cloud |
 | GCSA | GIAC | Intermediate | Cloud Security Automation |
+| ACRTP | Pwned Labs | Intermediate | AWS red teaming, 24-hour hands-on exam |
+| MCRTP | Pwned Labs | Intermediate | Azure and Microsoft 365 red teaming, 24-hour hands-on exam |
+| GCRTP | Pwned Labs | Intermediate | Google Cloud red teaming, 24-hour hands-on exam |
 
 ### ✅ Phase Checklist
 
